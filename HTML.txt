@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">MySite</div>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+</header>
+
+<div class="intro">
+    <h1>Welcome to COE </h1>
+    <p>A clean, responsive CSS grid + flexbox skeleton.</p>
+    <div class="buttons">
+        <button>See Updates</button>
+        <button>Learn HTML & CSS</button>
+    </div>
+</div>
+
+<section class="highlights">
+    <div class="highlight-item">
+        <h2>Event</h2>
+        <ul>
+            <li>Weekly Tech Talk</li>
+            <li>Student Hackathons</li>
+            <li>Career Fairs</li>
+        </ul>
+        <a href="#">View event</a>
+    </div>
+    <div class="highlight-item">
+        <h2>Clubs</h2>
+        <ul>
+            <li>AI & Robotics</li>
+            <li>Web Dev Circle</li>
+            <li>Design Guild</li>
+        </ul>
+        <a href="#">See clubs</a>
+    </div>
+    <div class="highlight-item">
+        <h2>Facilities</h2>
+        <ul>
+            <li>Library</li>
+            <li>Laps</li>
+            <li>Cafe</li>
+        </ul>
+        <a href="#">See facilities</a>
+    </div>
+</section>
+
+<div class="stay-connected">
+    <h3>Stay Connected</h3>
+    <div class="social-links">
+        <a href="#">Facebook</a>
+        <a href="#">Instagram</a>
+        <a href="#">Twitter</a>
+    </div>
+</div>
+
+<div class="starter-template">
+    <p>Get the Starter Template</p>
+    <button>Browse Announcements</button>
+    <button>See HTML/CSS Examples</button>
+</div>
+
+<footer>
+    <p>© 2025 MySite. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
